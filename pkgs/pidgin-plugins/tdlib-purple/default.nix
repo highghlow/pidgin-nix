@@ -19,10 +19,10 @@ stdenv.mkDerivation (finalAttrs: {
   __structuredAttrs = true;
 
   src = fetchFromGitHub {
-    owner = "adrighem";
+    owner = "highghlow";
     repo = "tdlib-purple";
-    tag = "tdlib-purple-v${finalAttrs.version}";
-    hash = "sha256-8e4m+P20iM3FOZrmWzIm7/bIrohmyN2M1R2cJa+7ruA=";
+    rev = "b731684fce1d8d31160b072c3d2299f6b8a40b04";
+    hash = "sha256-/TqUTD9HVZIFWoqFFxEazoInACYFqSBfSyeX5S4ZI5c=";
   };
 
   preConfigure = ''
