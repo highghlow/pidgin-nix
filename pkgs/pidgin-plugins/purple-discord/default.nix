@@ -12,13 +12,13 @@
 
 stdenv.mkDerivation {
   pname = "purple-discord";
-  version = "unstable-2026-10-25";
+  version = "unstable-2026-12-24";
 
   src = fetchFromGitHub {
     owner = "EionRobb";
     repo = "purple-discord";
-    rev = "ef5993d5677978c08df845601b385f42a23132a9";
-    sha256 = "sha256-/ZuudmJacSZCOW3uZqrqe3YAL+0FKOR/SWvkug5ziNg=";
+    rev = "aac56b94f5cf57fddb1dce463d4c38b649a9ff03";
+    sha256 = "sha256-5/725yuVnkcw9Pzwa4dAvHeyn77Oy6FTgKo3r78D/Rw=";
   };
 
   nativeBuildInputs = [
